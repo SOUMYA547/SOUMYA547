@@ -2,11 +2,11 @@
 <!-- All effects are animated SVG files that sit right next to this README (GitHub strips JS/CSS, so SVG is the way). Keep every file in the same folder. -->
 
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Soumyakanta Mahapatra, Software Engineer and Software Security" />
+  <img src="./header.svg" width="100%" alt="Soumyakanta Mahapatra, Software Engineer,AI/ML Developer and Software Security" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=720&lines=I+BREAK+SYSTEMS+TO+SECURE+THEM.;You+seek+answers+in+chance%2C;but+your+future+lies+in+your+actions.;I+DO+NOT+FOLLOW+DESTINY.+I+WRITE+IT." alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=720&lines=I+BREAK+SYSTEMS+TO+SECURE+THEM.;You+seek+answers+in+chance%2C;but+your+future+in+your+hands.;I+DO+NOT+FOLLOW+DESTINY.+I+CODE+IT." alt="Typing introduction" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./h-dossier.svg" width="100%" alt="The Dossier" /></p>
+<p align="center"><img src="./h-dossier.svg" width="100%" alt="The Doom Terminal" /></p>
 
 <p align="center"><img src="./terminal.svg" width="100%" alt="Animated terminal: whoami returns soumyakanta_mahapatra; the doctrine is to learn how systems break, then secure them" /></p>
 
@@ -25,12 +25,12 @@
 
 -  Computer Science and Engineering Student
 -  Passionate about Software Security , Cybersecurity, Artificial Intelligence, machine learning, GenAI & Software Development
--  Learning how Build Software, Design Systems or Systems break  and how to secure them
+-  Building Software, Designing Systems and Systems breaking and securing them
 -  Goal: Software Developer + Work in Security Research
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./h-domains.svg" width="100%" alt="DIGITAL FIELDS" /></p>
+<p align="center"><img src="./h-domains.svg" width="100%" alt="DIGITAL SKILLS" /></p>
 
 <p align="center"><img src="./spellbook.svg" width="100%" alt="Focus areas: Software Security, Cybersecurity, Ethical Hacking, Software Development and System Designing, Artificial Intelligence and Machine Learning, Frontend and Backend Development" /></p>
 
